@@ -1,0 +1,2 @@
+command: "uv run python scripts/generate_demo_plot.py --out demo_preview.png"
+output_image: "demo_preview.png"
